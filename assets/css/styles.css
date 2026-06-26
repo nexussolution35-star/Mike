@@ -577,3 +577,36 @@ h1,h2,h3,h4,h5 {
 
 /* join band background (home) */
 .join-bg{position:absolute;inset:0;background-color:#1d2531;background-image:url('assets/img/1600585152220-90363fe7e115.jpg');background-size:cover;background-position:center;opacity:.16}
+
+/* ============================================================
+   SERVICE DETAIL PAGES
+   ============================================================ */
+.feature-grid { display:grid; grid-template-columns: repeat(3,1fr); gap: 24px; }
+.feature { padding: 30px; border:1px solid var(--line); border-radius: var(--radius); background:#fff; transition:.3s; }
+.section--dark .feature { background: var(--ink-2); border-color: var(--line-dark); }
+.feature:hover { transform: translateY(-5px); box-shadow: var(--shadow-lg); border-color: transparent; }
+.feature .fic { width:50px; height:50px; border-radius:12px; background: var(--green-grad); display:grid; place-items:center; color:#fff; margin-bottom:18px; }
+.feature .fic svg { width:24px; }
+.feature h3 { font-size:1.22rem; }
+.feature p { margin-top:10px; font-size:.95rem; }
+
+.spec-list { display:grid; grid-template-columns: 1fr 1fr; gap: 12px 30px; }
+.spec-list li { display:flex; gap:12px; align-items:flex-start; }
+.spec-list li svg { width:19px; color: var(--green); flex:0 0 19px; margin-top:4px; }
+.section--dark .spec-list li svg { color: var(--green-bright); }
+
+.related { display:grid; grid-template-columns: repeat(3,1fr); gap: 18px; }
+.related a {
+  display:flex; align-items:center; justify-content:space-between; gap:14px; padding: 22px 24px;
+  background:#fff; border:1px solid var(--line); border-radius:12px; font-family:var(--ff-display);
+  text-transform:uppercase; letter-spacing:.04em; font-size:.95rem; color:var(--heading); transition:.25s;
+}
+.related a:hover { border-color: var(--green); color: var(--green); transform: translateY(-3px); box-shadow: var(--shadow); }
+.related a svg { width:18px; color: var(--green); flex:0 0 18px; }
+
+@media (max-width: 920px) {
+  .feature-grid { grid-template-columns: repeat(2,1fr); }
+  .related { grid-template-columns: 1fr; }
+  .spec-list { grid-template-columns: 1fr; }
+}
+@media (max-width: 620px) { .feature-grid { grid-template-columns: 1fr; } }
