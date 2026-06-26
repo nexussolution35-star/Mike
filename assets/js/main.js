@@ -20,7 +20,7 @@
 
   /* ---------- Hero slider ---------- */
   const hero = $('.hero');
-  if (hero) {
+  if (hero && $$('.hero-slide', hero).length) {
     const slides = $$('.hero-slide', hero);
     const dots = $$('.hero-dots button', hero);
     const cur = $('.hero-count b', hero);

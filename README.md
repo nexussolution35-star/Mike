@@ -13,6 +13,35 @@ The build follows a strict brief:
 - **Brand** — colours and the recreated **MPK** logo are driven by the supplied logo
   (lime→forest green gradient + charcoal), replacing B's blue accent.
 
+## Multi-page structure (lead-gen layout)
+
+The site was then restructured to match a reference contractor layout (Cloud Nine):
+a white sticky top nav and a lead-generation hero, repeated on **every** page.
+
+- **Nav:** Home · About · Services ▾ (dropdown) · Gallery · Service Areas · Financing ·
+  Blog · Contact, with a live "We're available now" phone and a **Get My Free Estimate** button.
+- **Shared hero** (on all pages, contextualised per page): big uppercase headline + green
+  accent rule, Google/Facebook 5.0 review badges, a checkmark trust list, and the
+  **"We call you back in 5 minutes!"** lead form (Name, Phone, Email, How Can We Help?,
+  Property Address, Brief message → Get My Free Estimate).
+
+| Page | File | Hero headline (contextualised) |
+|------|------|--------------------------------|
+| Home | `index.html` | The Cotswolds' Bespoke Kitchens, Wardrobes & Joinery |
+| About | `about.html` | Meet The Workshop Behind Your New Kitchen |
+| Services | `services.html` | Bespoke Kitchens, Joinery & Everything In Between |
+| Gallery | `gallery.html` | Our Handcrafted Kitchens & Joinery |
+| Service Areas | `service-areas.html` | Proudly Serving The Cotswolds & South West |
+| Financing | `financing.html` | Flexible Finance For Your Dream Kitchen |
+| Blog | `blog.html` | Kitchen Inspiration, Tips & Workshop Stories |
+| Contact | `contact.html` | Book Your Free Design Consultation |
+
+The home page keeps the full lower-section sequence below its hero (intro, categories,
+featured services, packages, process, blog, newsletter, testimonials, accreditations,
+quote band, loyalty band). Pages are generated from a shared header/hero/footer template
+for consistency. Placeholder details (phone `01242 123 456`, Cotswolds service area,
+prices, reviews) are ready for you to edit.
+
 ## Section sequence (A's conversion architecture → MPK)
 
 | # | Website A (Newmark)            | Mike's Pro Kitchens                          |
